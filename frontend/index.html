@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everest Restaurant | Himalayan Kitchen</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="nav wrap">
+    <a class="brand" href="#home" aria-label="Everest Restaurant home">
+      <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M2 34 18 8 25 19 31 5 47 34Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="m12 18 6 3 5-5m4 4 4 3 5-8M3 38h43" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>EVEREST<small>RESTAURANT</small></span>
+    </a>
+    <nav id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#visit">Visit us</a>
+    </nav>
+    <div class="nav-actions"><button class="basket-btn" id="basketOpen" aria-label="Open basket">Basket <span id="count">0</span></button><button class="primary nav-book" id="bookOpen">Book a table</button><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner wrap">
+    <div class="hero-copy">
+      <div class="eyebrow light"><span class="line"></span> HIMALAYAN KITCHEN</div>
+      <h1>A taste of<br><em>the mountains.</em></h1>
+      <p>Hand-folded momos, fragrant spices and comforting Himalayan classics. Come share a meal at Everest.</p>
+      <div class="hero-actions"><a class="primary" href="#menu">Explore the menu <span>↗</span></a><button class="outline" id="heroBook">Reserve a table</button></div>
+    </div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img src="assets/momo.jpg" alt="Photo of steamed chicken momos"><div class="art-label"><span>✦</span> HOUSE SPECIAL</div></div>
+  </div>
+  <div class="hero-bottom wrap"><span>EVEREST RESTAURANT</span><span>NEPAL · HIMALAYAN CUISINE</span></div>
+</section>
+<section class="menu-section wrap" id="menu">
+  <div class="section-heading"><div><div class="eyebrow"><span class="line"></span> FROM OUR KITCHEN</div><h2>Our menu</h2></div><p>Explore a selection of Himalayan favorites and everyday classics.</p></div>
+  <div class="filters" id="filters" aria-label="Menu categories"></div>
+  <div class="dish-grid" id="dishGrid"></div>
+  <p class="sample-note">Illustrative menu and prices in NPR. Availability may vary.</p>
+</section>
+<section class="story" id="story"><div class="wrap story-inner"><div class="story-mark" aria-hidden="true">✧</div><div><div class="eyebrow"><span class="line"></span> OUR STORY</div><h2>Made for sharing.</h2><p>Inspired by the flavors of Nepal, Everest brings together comforting recipes, warming spices and the joy of a meal shared around the table.</p></div></div></section>
+<section class="visit wrap" id="visit"><div><div class="eyebrow"><span class="line"></span> PLAN A VISIT</div><h2>Join us at the table.</h2><p>Kathmandu, Nepal · Sample restaurant location</p></div><button class="primary" id="visitBook">Request a table ↗</button></section>
+</main>
+<footer><div class="wrap">EVEREST RESTAURANT <span>Demo restaurant website · <a href="credits.html">Photo credits</a></span></div></footer>
+<dialog id="booking"><form id="bookingForm"><div class="dialog-head"><h2>Book a table</h2><button type="button" class="close" aria-label="Close">×</button></div><p>Send a reservation request.</p>
+<label>Your name<input name="name" required maxlength="100"></label>
+<label>Phone or email<input name="contact" required maxlength="150"></label>
+<div class="form-row"><label>Date<input name="date" type="date" required></label><label>Time<input name="time" type="time" required></label></div>
+<label>Guests<input name="guests" type="number" min="1" max="20" value="2" required></label>
+<button class="primary" type="submit">Send request</button><p class="status" role="status"></p></form></dialog>
+<dialog id="basket"><div class="dialog-head"><h2>Your basket</h2><button type="button" class="close" aria-label="Close">×</button></div><div id="basketItems"></div><p id="total"></p>
+<form id="orderForm"><label>Your name<input name="name" required maxlength="100"></label><button class="primary" type="submit">Submit order request</button><p class="status" role="status"></p></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>

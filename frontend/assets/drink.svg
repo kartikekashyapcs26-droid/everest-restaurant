@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 500"><defs>
+<radialGradient id="plate"><stop stop-color="#e9d5ac"/><stop offset=".73" stop-color="#c4a578"/><stop offset=".78" stop-color="#f5dfae"/><stop offset=".94" stop-color="#b08752"/><stop offset="1" stop-color="#806039"/></radialGradient>
+<radialGradient id="dough" cx=".35" cy=".25"><stop stop-color="#fff0cb"/><stop offset=".58" stop-color="#e6bf83"/><stop offset="1" stop-color="#b77c40"/></radialGradient>
+<radialGradient id="sauce"><stop stop-color="#e97526"/><stop offset="1" stop-color="#a83316"/></radialGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<g id="momo"><ellipse cy="13" rx="34" ry="17" fill="#70421e" opacity=".35"/><path d="M-33 5 Q-31 -12 -12 -23 Q-4 -29 0 -36 Q7 -28 15 -22 Q34 -9 33 7 Q31 24 0 25 Q-30 24 -33 5Z" fill="url(#dough)" stroke="#a9743e" stroke-width="1.4"/>
+<g fill="none" stroke="#a87542" stroke-width="2" stroke-linecap="round"><path d="M0 -34 Q-16 -16 -24 5 M0 -34 Q-7 -12 -12 13 M0 -34 Q2 -13 1 15 M0 -34 Q13 -13 14 11 M0 -34 Q22 -14 25 3"/></g>
+<g fill="none" stroke="#fff1ce" stroke-width="1.4" opacity=".85"><path d="M-3 -30 Q-17 -13 -20 1 M3 -29 Q12 -11 12 4 M-1 -25 Q-7 -9 -8 4"/></g></g>
+</defs><ellipse cx="260" cy="267" rx="213" ry="210" fill="#20120f" opacity=".45" filter="url(#shadow)"/><circle cx="260" cy="250" r="211" fill="url(#plate)"/><circle cx="260" cy="250" r="196" fill="none" stroke="#84643d" stroke-width="2"/><circle cx="260" cy="250" r="181" fill="none" stroke="#a88b59" stroke-width="2"/><path d="M170 110 L193 377 Q260 405 327 377 L350 110Z" fill="#d18b36" stroke="#f1d19c" stroke-width="6"/><ellipse cx="260" cy="110" rx="90" ry="23" fill="#f4c575"/><path d="M210 135 L225 355" stroke="#ffdf9d" stroke-width="12" opacity=".5"/><circle cx="340" cy="108" r="37" fill="#e9ba43" stroke="#f6d879" stroke-width="6"/></svg>
